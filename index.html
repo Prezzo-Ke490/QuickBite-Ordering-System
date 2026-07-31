@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickBite Food Ordering System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main>
+        <h1>QuickBite Food Ordering System</h1>
+        <p class="intro">Welcome to QuickBite, your convenient way to order delicious food from local restaurants with
+            ease.</p>
+
+        <form action="process.php" method="post">
+            <label for="customer-name">Customer Name</label>
+            <input type="text" id="customer-name" name="customer-name" required />
+
+            <label for="phone-number">Phone Number</label>
+            <input type="tel" id="phone-number" name="phone-number" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="food-item">Food Item</label>
+            <select id="food-item" name="food-item" required>
+                <option value="" selected disabled>Choose a food item</option>
+                <option value="pizza">Pizza</option>
+                <option value="burger">Burger</option>
+                <option value="pasta">Pasta</option>
+                <option value="salad">Salad</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required />
+
+            <label for="delivery-address">Delivery Address</label>
+            <textarea id="delivery-address" name="delivery-address" rows="3" required></textarea>
+
+            <label for="order-notes">Order Notes</label>
+            <textarea id="order-notes" name="order-notes" rows="3"></textarea>
+
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+
+            <div class="form-actions">
+                <button type="submit">Place order</button>
+                <button type="reset">Clear form</button>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
